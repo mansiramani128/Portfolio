@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mansi Portfolio</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: linear-gradient(to right, #667eea, #764ba2);
+        }
+
+        header {
+            text-align: center;
+            color: white;
+            padding: 40px;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        .box {
+            background: white;
+            padding: 20px;
+            margin: 15px auto;
+            border-radius: 12px;
+            width: 90%;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            transition: 0.3s;
+        }
+
+        .box:hover {
+            transform: scale(1.05);
+            transition: 0.3;
+        }
+
+        img {
+            border-radius: 50%;
+        }
+
+        button {
+            padding: 10px 20px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background: #333;
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <img src="C:\Users\me\Desktop\PORTFOLIO\WhatsApp Image 2026-04-04 at 11.51.38 AM (1).jpeg" width="120">
+    <h1 style="animation: fadeIn 2s;">Mansi Ramani</h1>
+    <p>Aspiring Web Develope | Passionate Developer </p>
+</header>
+
+<section>
+
+    <div class="box">
+        <h2>About Me</h2>
+        <p>I have 5+ years of experience in data handling and now I am learning web development. I am passionate about creating clean and modern websites.</p>
+    </div>
+
+    <div class="box">
+        <h2>Skills</h2>
+        <p>HTML | CSS | JavaScript | Excel | Communication</p>
+    </div>
+
+    <div class="box">
+        <h2>Projects</h2>
+        <p>✔ Portfolio Website- Personal Portfolio design</p>
+        <p>✔ Login Page - UI based Login design</p>
+        <p>✔ student form project - JavaScript form interaction</p>
+        <div style="text-align:center; margin-top: 15px;">
+            <button onclick="showproject()">🚀 view live demo</button>
+        </div>
+        <p id="demo" style="text-align: center; margin-top: 10px;"></p>
+    </div>
+
+    <div class="box">
+        <h2>Contact</h2>
+        <p>Email: ramanimansi65@gmail.com</p>
+        <p>Phone: 9726574956</p>
+
+        <button onclick="alert('Thank you for visiting!')">Contact Me</button>
+
+        <p>GitHub: github.com/mansi</p>
+        <p>LinkedIn: linkedin.com/mansi</p>
+    </div>
+
+</section>
+<script>
+    function showproject() {
+        document.getElementById("demo").innerHTML ='<input type="text" id="name" placeholder="Ente Name" style="padding:8px; margin:5px;"> <button onclick="showname()">Submit</button> <p id="result"></p>';
+
+    } 
+    function showname() {
+        var name=document.getElementById("name").value;
+        document.getElementById("result").innerHTML = "welcome " + name;
+    }
+</script>
+</body>
+</html>
