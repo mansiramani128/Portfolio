@@ -1,115 +1,259 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Mansi Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mansi Ramani | Portfolio</title>
 
-    <style>
-        body {
-            font-family: Arial;
-            margin: 0;
-            background: linear-gradient(to right, #667eea, #764ba2);
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
 
-        header {
-            text-align: center;
-            color: white;
-            padding: 40px;
-        }
+html {
+    scroll-behavior: smooth;
+}
 
-        section {
-            padding: 20px;
-        }
+body {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #fff;
+}
 
-        .box {
-            background: white;
-            padding: 20px;
-            margin: 15px auto;
-            border-radius: 12px;
-            width: 90%;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
-            transition: 0.3s;
-        }
+/* NAVBAR */
+nav {
+    position: sticky;
+    top: 0;
+    background: rgba(0,0,0,0.7);
+    backdrop-filter: blur(10px);
+    text-align: right;
+    padding: 10px;
+}
 
-        .box:hover {
-            transform: scale(1.05);
-            transition: 0.3;
-        }
+nav a {
+    color: #fff;
+    margin: 8px;
+    text-decoration: none;
+    font-size: 14px;
+}
 
-        img {
-            border-radius: 50%;
-        }
+/* HEADER */
+header {
+    text-align: center;
+    padding: 60px 20px;
+}
 
-        button {
-            padding: 10px 20px;
-            background: #667eea;
-            color: white;
-            border: none;
-            border-radius: 5px;
-        }
+header h1 {
+    font-size: 32px;
+}
 
-        button:hover {
-            background: #333;
-        }
+header p {
+    font-size: 14px;
+    color: #ccc;
+}
 
-        @keyframes fadeIn {
-            from {opacity: 0;}
-            to {opacity: 1;}
-        }
-    </style>
+/* SECTION */
+section {
+    max-width: 900px;
+    margin: auto;
+    padding: 15px;
+}
+
+/* BOX */
+.box {
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(6px);
+    padding: 18px;
+    margin: 15px 0;
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.2);
+    transition: all 0.3s ease;
+}
+
+/* ANIMATION */
+.box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px rgba(0,255,255,0.3);
+}
+
+/* TEXT */
+h2 {
+    color: #00e6ff;
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* BUTTON */
+button {
+    padding: 8px 18px;
+    background: linear-gradient(135deg, #00e6ff, #0072ff);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* INPUT */
+input {
+    padding: 7px;
+    margin: 5px;
+    border-radius: 5px;
+    border: none;
+    font-size: 13px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 12px;
+    font-size: 13px;
+    color: #aaa;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+}
+</style>
 </head>
 
 <body>
 
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#login">Login</a>
+    <a href="#contact">Contact</a>
+</nav>
+
 <header>
-    <img src="C:\Users\me\Desktop\PORTFOLIO\WhatsApp Image 2026-04-04 at 11.51.38 AM (1).jpeg" width="120">
-    <h1 style="animation: fadeIn 2s;">Mansi Ramani</h1>
-    <p>Aspiring Web Develope | Passionate Developer </p>
+    <h1>Mansi Ramani</h1>
+    <p>Web Developer | Frontend Enthusiast</p>
 </header>
 
 <section>
 
-    <div class="box">
-        <h2>About Me</h2>
-        <p>I have 5+ years of experience in data handling and now I am learning web development. I am passionate about creating clean and modern websites.</p>
-    </div>
+<div class="box" id="about">
+    <h2>About Me</h2>
+    <p>
+    BCA graduate with experience in data handling and administrative work.
+    Skilled in HTML, CSS, and JavaScript, with a passion for creating responsive websites.
+    </p>
+</div>
 
-    <div class="box">
-        <h2>Skills</h2>
-        <p>HTML | CSS | JavaScript | Excel | Communication</p>
-    </div>
+<div class="box" id="skills">
+    <h2>Skills</h2>
+    <p>HTML | CSS | JavaScript (Basic) | MS Excel | Communication</p>
+</div>
 
-    <div class="box">
-        <h2>Projects</h2>
-        <p>✔ Portfolio Website- Personal Portfolio design</p>
-        <p>✔ Login Page - UI based Login design</p>
-        <p>✔ student form project - JavaScript form interaction</p>
-        <div style="text-align:center; margin-top: 15px;">
-            <button onclick="showproject()">🚀 view live demo</button>
-        </div>
-        <p id="demo" style="text-align: center; margin-top: 10px;"></p>
-    </div>
+<div class="box" id="projects">
+    <h2>Projects</h2>
+    <p>✔ Portfolio Website – Responsive personal portfolio</p>
+    <p>✔ Login Page – Simple UI with validation</p>
+    <p>✔ Student Form – JavaScript form interaction</p>
 
-    <div class="box">
-        <h2>Contact</h2>
-        <p>Email: ramanimansi65@gmail.com</p>
-        <p>Phone: 9726574956</p>
+    <button onclick="showproject()">View Demo</button>
+    <div id="demo"></div>
+</div>
 
-        <button onclick="alert('Thank you for visiting!')">Contact Me</button>
+<!-- LOGIN -->
+<div class="box" id="login">
+    <h2>Login Page</h2>
 
-        <p>GitHub: github.com/mansi</p>
-        <p>LinkedIn: linkedin.com/mansi</p>
-    </div>
+    <input type="text" id="username" placeholder="Username (admin)"><br>
+    <input type="password" id="password" placeholder="Password (1234)"><br>
+
+    <button onclick="login()">Login</button>
+    <button onclick="autofill()">Use Demo Login</button>
+
+    <p style="font-size:12px; color:#ccc;">
+        Demo Login → Username: admin | Password: 1234
+    </p>
+
+    <p id="loginResult"></p>
+</div>
+
+<div class="box" id="contact">
+    <h2>Contact</h2>
+    <p>Email: ramanimansi65@gmail.com</p>
+    <p>Phone: 9726574956</p>
+    <p>GitHub: <a href="https://github.com/mansiramani128" target="_blank">github.com/mansiramani128</a></p>
+</div>
 
 </section>
-<script>
-    function showproject() {
-        document.getElementById("demo").innerHTML ='<input type="text" id="name" placeholder="Ente Name" style="padding:8px; margin:5px;"> <button onclick="showname()">Submit</button> <p id="result"></p>';
 
-    } 
-    function showname() {
-        var name=document.getElementById("name").value;
-        document.getElementById("result").innerHTML = "welcome " + name;
+<footer>
+    <p>© 2026 Mansi Ramani</p>
+</footer>
+
+<script>
+
+/* PROJECT DEMO */
+function showproject() {
+    document.getElementById("demo").innerHTML =
+    '<input type="text" id="name" placeholder="Enter Name">' +
+    '<button onclick="showname()">Submit</button>' +
+    '<p id="result"></p>';
+}
+
+function showname() {
+    var name = document.getElementById("name").value;
+
+    if(name === "") {
+        document.getElementById("result").innerHTML = "Please enter name";
+    } else {
+        document.getElementById("result").innerHTML = "Welcome " + name;
     }
+}
+
+/* LOGIN */
+function login() {
+    var user = document.getElementById("username").value.trim().toLowerCase();
+    var pass = document.getElementById("password").value.trim();
+
+    if(user === "" || pass === "") {
+        document.getElementById("loginResult").innerHTML = "Please enter all details";
+    }
+    else if(user === "admin" && pass === "1234") {
+        document.getElementById("loginResult").innerHTML = "Login Successful ✅";
+    }
+    else {
+        document.getElementById("loginResult").innerHTML = "Invalid Username or Password ❌";
+    }
+}
+
+/* AUTO FILL */
+function autofill() {
+    document.getElementById("username").value = "admin";
+    document.getElementById("password").value = "1234";
+}
+
 </script>
+
 </body>
 </html>
